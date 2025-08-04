@@ -1,0 +1,37 @@
+// Colores
+
+$verde: #84D9BC;
+$gris: #313C4E;
+
+//ASIGANACION DE COLORES
+$primary: $verde;
+$secondary: $gris;
+
+
+//TIPOGRAFIA
+
+$headings-font-family: 'Poppins', sans-serif;
+
+$headings-font-weight: 700;
+
+$font-family-sans-serif: 'Poppins', sans-serif;
+
+$h1-font-size: 4.5rem;
+$h2-font-size: 3.6rem;
+$h3-font-size: 3.2rem;
+
+//root lo agrego para hacer conversiones de rem a pixeles de manera mas sencilla
+$font-size-root: 62.5%;
+$font-size-base: 2rem;
+
+//ESPACIADOS
+$spacer: 5rem;
+
+
+
+
+
+
+//importar todo bootstrap
+
+@import '../../node_modules/bootstrap/scss/bootstrap.scss';
